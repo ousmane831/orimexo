@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ORIMEXO — Accueil, piste Nuit d'or</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0D0C}
+a{color:#F0B424;text-decoration:none}a:hover{color:#FFE08A}
+.hero{background:linear-gradient(180deg,rgba(14,13,12,.55) 0%,rgba(14,13,12,.35) 40%,#0E0D0C 100%),url(/_blob/87f31714e9d01f2fe3a47ceffb9fc157) center/cover no-repeat}
+.gold{background:linear-gradient(100deg,#FFE08A 0%,#F0B424 30%,#C98410 65%,#E9AE2A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-gold{background:linear-gradient(100deg,#F0B424,#C98410)}
+.metier:hover{background:rgba(240,180,36,.06)}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #F7F2E8; background: #0E0D0C; min-height: 100vh">
+
+<!-- NAV -->
+<header style="position: relative; z-index: 2; border-bottom: 1px solid rgba(247,242,232,.12)">
+<div style="max-width: 1320px; margin: 0 auto; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; justify-content: space-between">
+<a href="#" style="display: flex; align-items: center; gap: 14px; color: #F7F2E8">
+<img src="/_blob/920ada74ff53b7e061b583c832af972f" alt="" style="width: 44px; height: 44px">
+<span style="font-family: Cinzel, serif; font-size: 22px; letter-spacing: .28em">ORIMEXO</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 13px; letter-spacing: .06em">
+<a href="#" style="color: #F7F2E8">Le groupe</a><a href="#metiers" style="color: #F7F2E8">Nos métiers</a><a href="#" style="color: #F7F2E8">Secteurs</a><a href="#" style="color: #F7F2E8">Groupes internationaux</a><a href="#" style="color: #F7F2E8">Engagements</a><a href="#" style="color: #F7F2E8">Carrières</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 16px; font-size: 13px">
+<a href="#" style="color: #F7F2E8">FR</a><span style="color: #8C877E">|</span><a href="#" style="color: #B5AFA4">EN</a>
+<a href="#" style="border: 1px solid rgba(240,180,36,.6); padding: 11px 20px; color: #F0B424; letter-spacing: .08em">ESPACE CLIENT</a>
+</div>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="margin-top: -85px; padding: 220px 40px 72px">
+<div style="max-width: 1320px; margin: 0 auto">
+<p style="margin: 0 0 24px; font-size: 12px; letter-spacing: .4em; color: #F0B424">GROUPE DE SERVICES AUX ENTREPRISES · DIAMNIADIO · DAKAR</p>
+<h1 style="margin: 0; max-width: 980px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(44px, 6.4vw, 92px); line-height: 1.02">Les services qui font fonctionner vos sites, vos équipes <em class="gold">et vos projets.</em></h1>
+<p style="margin: 28px 0 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #D9D3C7">Sept métiers, un interlocuteur, un engagement, un résultat mesuré. Du siège de douze étages à la base vie la plus isolée du pays.</p>
+
+<!-- Booking bar -->
+<form style="margin-top: 56px; display: flex; flex-wrap: wrap; align-items: stretch; background: rgba(14,13,12,.78); border: 1px solid rgba(240,180,36,.35); backdrop-filter: blur(14px)" aria-label="Réservation rapide">
+<label style="flex: 1 1 220px; padding: 18px 24px; border-right: 1px solid rgba(247,242,232,.1); display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; letter-spacing: .2em; color: #F0B424">SERVICE</span><select style="background: transparent; border: 0; color: #F7F2E8; font: 500 15px Montserrat, sans-serif"><option>Transfert aéroport AIBD</option><option>Chauffeur de direction</option><option>Nettoyage ponctuel</option><option>Conciergerie</option></select></label>
+<label style="flex: 1 1 180px; padding: 18px 24px; border-right: 1px solid rgba(247,242,232,.1); display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; letter-spacing: .2em; color: #F0B424">DATE ET HEURE</span><input type="text" value="Lun. 14 déc. · 06:40" style="background: transparent; border: 0; color: #F7F2E8; font: 500 15px Montserrat, sans-serif"></label>
+<label style="flex: 1 1 220px; padding: 18px 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; letter-spacing: .2em; color: #F0B424">LIEU</span><input type="text" value="Vol AF 718 → Radisson Diamniadio" style="background: transparent; border: 0; color: #F7F2E8; font: 500 15px Montserrat, sans-serif"></label>
+<a href="Devis.dc.html" class="btn-gold" style="flex: 0 0 auto; display: flex; align-items: center; gap: 12px; padding: 0 36px; min-height: 72px; color: #0E0D0C; font-weight: 600; font-size: 13px; letter-spacing: .14em">VOIR LE PRIX <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</form>
+<div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 28px; font-size: 13px; color: #B5AFA4">
+<span>Prix TTC affiché avant validation</span><span>Wave · Orange Money · Free Money · Carte</span><a href="Devis.dc.html">Besoin sur mesure ? Demander un devis →</a>
+</div>
+</div>
+</section>
+
+<!-- SIGNATURE -->
+<section style="padding: 120px 40px; text-align: center">
+<img src="/_blob/920ada74ff53b7e061b583c832af972f" alt="" style="width: 64px; height: 64px">
+<p style="margin: 28px auto 0; font-family: Cinzel, serif; font-size: 14px; letter-spacing: .5em" class="gold">NO CHALLENGE TOO GREAT</p>
+<p style="margin: 28px auto 0; max-width: 900px; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.25; font-weight: 400">Nous prenons en charge les services qui font fonctionner vos sites, vos équipes et vos projets, afin que vous vous consacriez pleinement à <em style="color: #F0B424">votre cœur de métier.</em></p>
+</section>
+
+<!-- METIERS (interactive) -->
+<section id="metiers" style="padding: 40px 40px 120px">
+<div style="max-width: 1320px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; border-bottom: 1px solid rgba(247,242,232,.14); padding-bottom: 28px">
+<h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 46px); letter-spacing: .06em">Sept métiers. <span style="color: #8C877E">Une seule exigence.</span></h2>
+<p style="margin: 0; max-width: 420px; color: #B5AFA4; line-height: 1.7; font-size: 15px">Chaque métier se confie seul ou s'associe aux autres dans un contrat multiservice.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 56px; margin-top: 8px">
+<div style="flex: 1 1 520px; min-width: 0">
+<sc-for list="{{metiers}}" as="m" hint-placeholder-count="7">
+<button type="button" onClick="{{m.pick}}" class="metier" style="{{m.rowStyle}}">
+<span style="font-family: Cinzel, serif; font-size: 13px; color: #8C877E; width: 32px">{{m.num}}</span>
+<span style="flex: 1; text-align: left; font-family: 'Cormorant Garamond', serif; font-size: 30px">{{m.name}}</span>
+<span style="font-size: 13px; color: #B5AFA4; text-align: right">{{m.promise}}</span>
+</button>
+</sc-for>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; align-self: flex-start; position: sticky; top: 24px">
+<div style="aspect-ratio: 4 / 5; background: radial-gradient(120% 80% at 70% 20%, #3A2A0E 0%, #17130D 55%, #0E0D0C 100%); border: 1px solid rgba(240,180,36,.25); display: flex; flex-direction: column; justify-content: space-between; padding: 36px">
+<span style="font-size: 11px; letter-spacing: .25em; color: #8C877E">PHOTO · {{sel.photo}}</span>
+<div>
+<p style="margin: 0; font-family: Cinzel, serif; font-size: 12px; letter-spacing: .3em; color: #F0B424">ORIMEXO {{sel.code}}</p>
+<p style="margin: 14px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 40px; line-height: 1.1">{{sel.promise}}</p>
+<p style="margin: 18px 0 0; color: #D9D3C7; line-height: 1.7; font-size: 15px">{{sel.prestations}}</p>
+<p style="margin: 10px 0 0; color: #8C877E; font-size: 13px">Pour : {{sel.clients}}</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="Metier-Mobility.dc.html" style="padding: 14px 22px; border: 1px solid #F0B424; font-size: 12px; letter-spacing: .14em">DÉCOUVRIR LE MÉTIER</a>
+<a href="Devis.dc.html" class="btn-gold" style="padding: 14px 22px; color: #0E0D0C; font-weight: 600; font-size: 12px; letter-spacing: .14em">DEMANDER UN DEVIS</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TROIS FORMULES -->
+<section style="padding: 110px 40px; background: #15130F; border-top: 1px solid rgba(240,180,36,.18)">
+<div style="max-width: 1320px; margin: 0 auto">
+<p style="margin: 0; font-size: 12px; letter-spacing: .4em; color: #F0B424">TROIS FAÇONS DE TRAVAILLER ENSEMBLE</p>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: rgba(247,242,232,.1)">
+<div style="background: #15130F; padding: 40px 36px 44px"><p style="margin: 0; font-family: Cinzel, serif; color: #8C877E">I</p><h3 style="margin: 18px 0 14px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px">L'intervention ponctuelle</h3><p style="margin: 0; color: #B5AFA4; line-height: 1.7; font-size: 15px">Une mission précise, un prix connu ou un devis accepté avant le démarrage, un compte rendu signé à la fin.</p><p style="margin: 24px 0 0; font-size: 13px; color: #F0B424">Réservation et paiement en ligne</p></div>
+<div style="background: #15130F; padding: 40px 36px 44px"><p style="margin: 0; font-family: Cinzel, serif; color: #8C877E">II</p><h3 style="margin: 18px 0 14px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px">Le contrat de service</h3><p style="margin: 0; color: #B5AFA4; line-height: 1.7; font-size: 15px">Un métier confié dans la durée, des indicateurs convenus et un rapport chaque mois.</p><p style="margin: 24px 0 0; font-size: 13px; color: #F0B424">Indicateurs en temps réel dans l'espace client</p></div>
+<div style="background: #15130F; padding: 40px 36px 44px"><p style="margin: 0; font-family: Cinzel, serif; color: #8C877E">III</p><h3 style="margin: 18px 0 14px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px">Le contrat multiservice</h3><p style="margin: 0; color: #B5AFA4; line-height: 1.7; font-size: 15px">Plusieurs métiers, un responsable de compte unique, des engagements et un rapport communs.</p><p style="margin: 24px 0 0; font-size: 13px; color: #F0B424">Tableau de bord consolidé, facture unique</p></div>
+</div>
+</div>
+</section>
+
+<!-- PLATEFORME TEASER -->
+<section style="padding: 120px 40px">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 380px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .4em; color: #F0B424">ESPACE CLIENT</p>
+<h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.1">Chaque mission, <em class="gold">prouvée et mesurée.</em></h2>
+<p style="margin: 24px 0 0; color: #B5AFA4; line-height: 1.8; font-size: 16px">Suivez vos demandes en temps réel, le véhicule sur la carte, les photos avant et après, la signature et la facture. Vous voyez ce que nos équipes voient, au même moment.</p>
+<a href="#" class="btn-gold" style="display: inline-block; margin-top: 32px; padding: 16px 28px; color: #0E0D0C; font-weight: 600; font-size: 12px; letter-spacing: .14em">ACCÉDER À MON ESPACE</a>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; background: #F7F2E8; color: #1A1814; padding: 28px; box-shadow: 0 40px 120px rgba(240,180,36,.12)">
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #6B655B"><span style="font-family: Cinzel, serif; letter-spacing: .2em; color: #1A1814">DEM-2027-000148</span><span style="background: #1A1814; color: #F0B424; padding: 6px 12px; letter-spacing: .1em">EN COURS</span></div>
+<p style="margin: 18px 0 4px; font-family: 'Cormorant Garamond', serif; font-size: 28px">Transfert AIBD → Diamniadio</p>
+<p style="margin: 0; font-size: 13px; color: #6B655B">Chauffeur : Moussa N. · Classe E · DK-4821-AB · Arrivée estimée 07:32</p>
+<div style="margin-top: 24px; height: 150px; background: repeating-linear-gradient(90deg, #E8E1D2 0 1px, transparent 1px 48px), repeating-linear-gradient(0deg, #E8E1D2 0 1px, transparent 1px 48px), #F0EADD; position: relative">
+<svg viewBox="0 0 520 150" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true"><path d="M20 120 C 140 110, 180 40, 300 60 S 460 30, 500 26" fill="none" stroke="#C98410" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/><circle cx="300" cy="60" r="9" fill="#1A1814"/><circle cx="300" cy="60" r="4" fill="#F0B424"/><circle cx="500" cy="26" r="6" fill="none" stroke="#1A1814" stroke-width="2"/></svg>
+</div>
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; font-size: 11px; letter-spacing: .06em">
+<span style="border-top: 3px solid #C98410; padding-top: 8px">Confirmée</span><span style="border-top: 3px solid #C98410; padding-top: 8px">Planifiée</span><span style="border-top: 3px solid #1A1814; padding-top: 8px; font-weight: 600">En cours</span><span style="border-top: 3px solid #D8D0C0; padding-top: 8px; color: #6B655B">Terminée</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ENGAGEMENTS -->
+<section style="padding: 100px 40px; border-top: 1px solid rgba(247,242,232,.1)">
+<div style="max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px">
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 64px" class="gold">7</p><p style="margin: 6px 0 0; color: #B5AFA4; font-size: 14px; line-height: 1.6">métiers complémentaires sous une même marque</p></div>
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 64px" class="gold">24/7</p><p style="margin: 6px 0 0; color: #B5AFA4; font-size: 14px; line-height: 1.6">astreinte et bouton d'urgence dans l'espace client</p></div>
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 64px" class="gold">100 %</p><p style="margin: 6px 0 0; color: #B5AFA4; font-size: 14px; line-height: 1.6">des missions clôturées avec rapport et signature</p></div>
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 64px" class="gold">ISO</p><p style="margin: 6px 0 0; color: #B5AFA4; font-size: 14px; line-height: 1.6">procédures dans le cadre des normes 9001, 45001 et 14001</p></div>
+</div>
+</section>
+
+<!-- INTERNATIONAL -->
+<section style="padding: 0 40px 120px">
+<div style="max-width: 1320px; margin: 0 auto; border: 1px solid rgba(240,180,36,.3); padding: 64px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; align-items: center; background: linear-gradient(120deg, #1B160D, #0E0D0C 60%)">
+<div style="flex: 1 1 520px"><p style="margin: 0; font-size: 12px; letter-spacing: .4em; color: #F0B424">FOR INTERNATIONAL GROUPS</p><h2 style="margin: 18px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(30px, 3vw, 44px); line-height: 1.15">Your local partner in Senegal. Subcontracting, white label, local content and joint ventures.</h2></div>
+<a href="#" style="padding: 16px 28px; border: 1px solid #F0B424; font-size: 12px; letter-spacing: .14em">TALK TO OUR TEAM</a>
+</div>
+</section>
+
+<!-- DG -->
+<section style="padding: 110px 40px; background: #F7F2E8; color: #1A1814; text-align: center">
+<p style="margin: 0 auto; max-width: 980px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(28px, 3vw, 42px); line-height: 1.3">« Un client qui nous confie un site, une équipe ou un projet nous confie une part de sa réussite. Notre rôle est de tenir chaque engagement, sans exception. »</p>
+<p style="margin: 32px 0 0; font-family: Cinzel, serif; font-size: 13px; letter-spacing: .3em; color: #8A5A06">EMMA DIOUF · FONDATRICE ET DIRECTRICE GÉNÉRALE</p>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding: 80px 40px 40px; border-top: 1px solid rgba(240,180,36,.25)">
+<div style="max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; font-size: 14px; line-height: 1.9; color: #B5AFA4">
+<div><div style="display: flex; align-items: center; gap: 12px"><img src="/_blob/920ada74ff53b7e061b583c832af972f" alt="" style="width: 40px; height: 40px"><span style="font-family: Cinzel, serif; color: #F7F2E8; letter-spacing: .28em; font-size: 18px">ORIMEXO</span></div><p style="margin: 16px 0 0">No challenge too great</p></div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">SIÈGE</p>SD City, Villa 115<br>Pôle urbain de Diamniadio</div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">AGENCE</p>Immeuble Chester One, Villa 85 bis<br>Ngor Almadies, Dakar</div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">CONTACT</p>+221 78 123 02 02<br>+221 78 751 26 26<br>contact@orimexo.com</div>
+</div>
+<div style="max-width: 1320px; margin: 56px auto 0; padding-top: 24px; border-top: 1px solid rgba(247,242,232,.1); display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 12px; color: #8C877E"><span>© 2027 ORIMEXO SARL · RCCM [À FOURNIR] · NINEA [À FOURNIR]</span><span>Mentions légales · CGV · Confidentialité · Cookies</span></div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="#" aria-label="Écrire sur WhatsApp" style="position: fixed; right: 28px; bottom: 28px; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0E0D0C; box-shadow: 0 12px 40px rgba(0,0,0,.5)" class="btn-gold"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .8-.4 1.6c-3.8.4-7.6-3.4-7.2-7.2L10.5 7l.8 2z"/></svg></a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5200}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { picked: 2 }; }
+  renderVals() {
+    const data = [
+      { code: 'FACILITY', name: 'Facility', promise: 'Des sites qui fonctionnent, sans interruption', prestations: 'Propreté et hygiène, maintenance technique, énergie et environnement, services généraux.', clients: 'sièges, banques, zones économiques, centres de données, administrations', photo: 'HALL DE SIÈGE AU PETIT MATIN' },
+      { code: 'SITE SUPPORT', name: 'Site Support', promise: 'Des bases vie à la hauteur des opérations', prestations: 'Hébergement et accès, restauration collective, blanchisserie, vie du camp.', clients: 'mines, projets gaziers et portuaires, grands chantiers', photo: 'BASE VIE AU CRÉPUSCULE' },
+      { code: 'MOBILITY', name: 'Mobility', promise: 'Chaque trajet assuré, chaque horaire tenu', prestations: 'Transport du personnel, gestion de flotte, chauffeurs de direction, transferts aéroport.', clients: 'entreprises du pôle de Diamniadio, sociétés portuaires, ambassades', photo: 'BERLINE NOIRE, AUTOROUTE À PÉAGE' },
+      { code: 'RELOCATION', name: 'Relocation', promise: 'Une arrivée sereine, une installation réussie', prestations: 'Immigration, logement d’entreprise, installation, déménagement et départ.', clients: 'groupes internationaux, organisations internationales, cadres expatriés', photo: 'APPARTEMENT MEUBLÉ, VUE OCÉAN' },
+      { code: 'BUSINESS DEVELOPMENT', name: 'Business Development', promise: 'S’implanter et prospérer au Sénégal', prestations: 'Implantation clé en main, premiers recrutements, fournisseurs et contenu local, prospection.', clients: 'investisseurs étrangers, filiales en création, donneurs d’ordre', photo: 'SALLE DE CONSEIL, DIAMNIADIO' },
+      { code: 'EVENTS', name: 'Events', promise: 'Recevoir au Sénégal, à la hauteur des grands rendez-vous', prestations: 'Conférences et congrès, délégations officielles, séminaires, accréditation.', clients: 'entreprises, institutions, organisateurs de congrès', photo: 'CENTRE DE CONFÉRENCES ABDOU DIOUF' },
+      { code: 'CONCIERGE', name: 'Concierge', promise: 'L’attention réservée à ceux qui comptent', prestations: 'Conciergerie d’entreprise, programme Executive, marque blanche, privilèges.', clients: 'employeurs, dirigeants, banques, assureurs, opérateurs', photo: 'COMPTOIR DE CONCIERGERIE, LAITON' }
+    ];
+    const p = this.state.picked;
+    const base = 'width: 100%; display: flex; align-items: center; gap: 24px; padding: 22px 16px; background: transparent; border: 0; border-bottom: 1px solid rgba(247,242,232,.1); cursor: pointer; font-family: Montserrat, sans-serif; ';
+    return {
+      sel: data[p],
+      metiers: data.map((m, i) => ({
+        ...m,
+        num: String(i + 1).padStart(2, '0'),
+        rowStyle: base + (i === p ? 'color: #F0B424; box-shadow: inset 3px 0 0 #F0B424;' : 'color: #F7F2E8;'),
+        pick: () => this.setState({ picked: i })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ORIMEXO — Accueil, piste Ivoire</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F2E8}
+a{color:#1A1814;text-decoration:none}a:hover{color:#8A5A06}
+.photo{background:url(/_blob/87f31714e9d01f2fe3a47ceffb9fc157) 42% center/cover no-repeat}
+.btn-gold{background:linear-gradient(100deg,#F0B424,#C98410)}
+.card:hover{background:#1A1814;color:#F7F2E8}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #1A1814; background: #F7F2E8">
+
+<!-- NAV -->
+<header style="max-width: 1360px; margin: 0 auto; padding: 22px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#" style="display: flex; align-items: center; gap: 12px"><img src="/_blob/fb80b02c3095191b230457f96c489328" alt="" style="width: 42px; height: 42px"><span style="font-family: Cinzel, serif; font-size: 21px; letter-spacing: .28em">ORIMEXO</span></a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 30px; font-size: 13px; font-weight: 500"><a href="#">Le groupe</a><a href="#">Nos métiers</a><a href="#">Secteurs</a><a href="#">International</a><a href="#">Engagements</a><a href="#">Actualités</a></nav>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 13px"><a href="#">FR · <span style="color: #6B655B">EN</span></a><a href="#" style="background: #1A1814; color: #F7F2E8; padding: 12px 20px; letter-spacing: .1em; font-size: 12px">ESPACE CLIENT</a></div>
+</header>
+
+<!-- HERO split -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 40px 48px 0; display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 40px 0">
+<div>
+<p style="margin: 0; font-family: Cinzel, serif; font-size: 13px; letter-spacing: .45em; color: #8A5A06">NO CHALLENGE TOO GREAT</p>
+<h1 style="margin: 28px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(48px, 6vw, 96px); line-height: .98; letter-spacing: -.01em">Un interlocuteur.<br>Un engagement.<br><em style="color: #8A5A06">Un résultat mesuré.</em></h1>
+<p style="margin: 32px 0 0; max-width: 500px; font-size: 17px; line-height: 1.75; color: #4A453D">Le groupe sénégalais de services aux entreprises, à la hauteur des standards internationaux, avec l'ancrage et l'agilité d'une entreprise locale.</p>
+</div>
+
+<!-- Audience switcher -->
+<div style="margin-top: 48px">
+<p style="margin: 0 0 14px; font-size: 11px; letter-spacing: .3em; color: #6B655B">VOUS ÊTES</p>
+<div role="tablist" aria-label="Votre profil" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{aud}}" as="a" hint-placeholder-count="4">
+<button type="button" role="tab" onClick="{{a.pick}}" style="{{a.style}}">{{a.label}}</button>
+</sc-for>
+</div>
+<div style="margin-top: 18px; background: #FFFFFF; border: 1px solid #E3DACA; padding: 26px 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<p style="margin: 0; flex: 1 1 280px; font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.3">{{cur.text}}</p>
+<a href="Devis.dc.html" class="btn-gold" style="padding: 15px 24px; font-weight: 600; font-size: 12px; letter-spacing: .14em; color: #0E0D0C; white-space: nowrap">{{cur.cta}}</a>
+</div>
+</div>
+</div>
+<div class="photo" role="img" aria-label="Hall d'accueil ORIMEXO, Diamniadio" style="flex: 1 1 460px; min-height: 680px; border-radius: 340px 340px 0 0"></div>
+</section>
+
+<!-- MARQUEE secteurs -->
+<section style="margin-top: 0; background: #1A1814; color: #F7F2E8; padding: 26px 48px">
+<div style="max-width: 1360px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 14px 44px; justify-content: space-between; font-family: Cinzel, serif; font-size: 13px; letter-spacing: .22em">
+<span>MINES, GAZ ET ÉNERGIE</span><span style="color: #F0B424">·</span><span>INDUSTRIE ET ZONES ÉCONOMIQUES</span><span style="color: #F0B424">·</span><span>CENTRES DE DONNÉES</span><span style="color: #F0B424">·</span><span>BANQUES ET SIÈGES</span><span style="color: #F0B424">·</span><span>INSTITUTIONS</span>
+</div>
+</section>
+
+<!-- METIERS grid -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 130px 48px 110px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; align-items: end">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 4.4vw, 64px); line-height: 1.02; max-width: 640px">Sept métiers, confiés seuls ou réunis dans un contrat multiservice.</h2>
+<a href="#" style="font-size: 13px; letter-spacing: .12em; border-bottom: 1px solid #8A5A06; padding-bottom: 6px">TOUS LES MÉTIERS</a>
+</div>
+<div style="margin-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); border-top: 1px solid #D8CDB8; border-left: 1px solid #D8CDB8">
+<sc-for list="{{metiers}}" as="m" hint-placeholder-count="7">
+<a href="Metier-Mobility.dc.html" class="card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 260px; padding: 32px; border-right: 1px solid #D8CDB8; border-bottom: 1px solid #D8CDB8; color: inherit; transition: background .3s, color .3s">
+<div style="display: flex; justify-content: space-between; font-family: Cinzel, serif; font-size: 12px; letter-spacing: .2em"><span>{{m.num}}</span><span style="color: #8A5A06">ORIMEXO</span></div>
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05">{{m.name}}</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.6; opacity: .75">{{m.promise}}</p></div>
+</a>
+</sc-for>
+<a href="Devis.dc.html" style="display: flex; flex-direction: column; justify-content: space-between; min-height: 260px; padding: 32px; border-right: 1px solid #D8CDB8; border-bottom: 1px solid #D8CDB8; background: linear-gradient(140deg, #F0B424, #C98410); color: #0E0D0C">
+<span style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: .2em">SUR MESURE</span>
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05">Un besoin qui réunit plusieurs métiers ?</p><p style="margin: 14px 0 0; font-weight: 600; font-size: 12px; letter-spacing: .14em">DEMANDER UN DEVIS →</p></div>
+</a>
+</div>
+</section>
+
+<!-- METHODE -->
+<section style="background: #EFE7D7; padding: 110px 48px">
+<div style="max-width: 1360px; margin: 0 auto">
+<p style="margin: 0; font-size: 12px; letter-spacing: .4em; color: #8A5A06">NOTRE MÉTHODE</p>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+<div style="border-top: 2px solid #1A1814; padding-top: 24px"><p style="margin: 0; font-family: Cinzel, serif; font-size: 13px; color: #8A5A06">01</p><h3 style="margin: 14px 0 10px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Comprendre</h3><p style="margin: 0; font-size: 15px; line-height: 1.7; color: #4A453D">Visite du site, écoute des équipes, analyse des contraintes et des risques.</p></div>
+<div style="border-top: 2px solid #1A1814; padding-top: 24px"><p style="margin: 0; font-family: Cinzel, serif; font-size: 13px; color: #8A5A06">02</p><h3 style="margin: 14px 0 10px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Convenir</h3><p style="margin: 0; font-size: 15px; line-height: 1.7; color: #4A453D">Niveaux de service écrits, délais, pénalités et bonus inscrits au contrat.</p></div>
+<div style="border-top: 2px solid #1A1814; padding-top: 24px"><p style="margin: 0; font-family: Cinzel, serif; font-size: 13px; color: #8A5A06">03</p><h3 style="margin: 14px 0 10px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Déployer</h3><p style="margin: 0; font-size: 15px; line-height: 1.7; color: #4A453D">Équipes formées et encadrées, mobilisables de Dakar aux sites les plus isolés.</p></div>
+<div style="border-top: 2px solid #1A1814; padding-top: 24px"><p style="margin: 0; font-family: Cinzel, serif; font-size: 13px; color: #8A5A06">04</p><h3 style="margin: 14px 0 10px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500">Mesurer</h3><p style="margin: 0; font-size: 15px; line-height: 1.7; color: #4A453D">Rapport mensuel, preuves horodatées par QR code et actions correctives.</p></div>
+</div>
+</div>
+</section>
+
+<!-- DIRECTION -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 130px 48px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 0 1 380px; aspect-ratio: 3 / 4; background: linear-gradient(160deg, #E3DACA, #CFC2A8); display: flex; align-items: flex-end; padding: 24px; box-sizing: border-box"><span style="font-size: 11px; letter-spacing: .2em; color: #4A453D">PORTRAIT · EMMA DIOUF</span></div>
+<div style="flex: 1 1 480px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.25">« Un client qui nous confie un site, une équipe ou un projet nous confie une part de sa réussite. Notre rôle est de tenir chaque engagement, sans exception. »</p>
+<p style="margin: 32px 0 0; font-family: Cinzel, serif; font-size: 13px; letter-spacing: .3em; color: #8A5A06">EMMA DIOUF · FONDATRICE ET DIRECTRICE GÉNÉRALE</p>
+</div>
+</section>
+
+<!-- ACTUALITES -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 0 48px 130px">
+<div style="display: flex; justify-content: space-between; align-items: end; border-bottom: 1px solid #D8CDB8; padding-bottom: 22px"><h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 400; font-size: 28px; letter-spacing: .1em">Actualités</h2><a href="#" style="font-size: 13px; color: #8A5A06">Toutes les actualités →</a></div>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px">
+<article><div style="aspect-ratio: 16 / 10; background: #E3DACA"></div><p style="margin: 18px 0 8px; font-size: 11px; letter-spacing: .2em; color: #8A5A06">[CATÉGORIE] · [DATE]</p><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.2">[Titre de l'article fourni par ORIMEXO]</h3></article>
+<article><div style="aspect-ratio: 16 / 10; background: #D9CEB8"></div><p style="margin: 18px 0 8px; font-size: 11px; letter-spacing: .2em; color: #8A5A06">[CATÉGORIE] · [DATE]</p><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.2">[Titre de l'article fourni par ORIMEXO]</h3></article>
+<article><div style="aspect-ratio: 16 / 10; background: #CFC2A8"></div><p style="margin: 18px 0 8px; font-size: 11px; letter-spacing: .2em; color: #8A5A06">[CATÉGORIE] · [DATE]</p><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.2">[Titre de l'article fourni par ORIMEXO]</h3></article>
+</div>
+</section>
+
+<!-- CTA + FOOTER -->
+<footer style="background: #0E0D0C; color: #F7F2E8; padding: 110px 48px 40px">
+<div style="max-width: 1360px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: end; padding-bottom: 80px; border-bottom: 1px solid rgba(247,242,232,.14)">
+<h2 style="margin: 0; max-width: 760px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 4.6vw, 68px); line-height: 1.05">Parlons de votre site, de vos équipes, <em style="color: #F0B424">de votre projet.</em></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="Devis.dc.html" class="btn-gold" style="padding: 17px 28px; color: #0E0D0C; font-weight: 600; font-size: 12px; letter-spacing: .14em">DEMANDER UN DEVIS</a><a href="#" style="padding: 17px 28px; border: 1px solid rgba(247,242,232,.4); color: #F7F2E8; font-size: 12px; letter-spacing: .14em">ÊTRE RAPPELÉ</a></div>
+</div>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; font-size: 14px; line-height: 1.9; color: #B5AFA4">
+<div><span style="font-family: Cinzel, serif; color: #F7F2E8; letter-spacing: .28em; font-size: 18px">ORIMEXO</span><p style="margin: 10px 0 0">Services aux entreprises<br>Sénégal · Afrique de l'Ouest</p></div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">SIÈGE</p>SD City, Villa 115<br>Pôle urbain de Diamniadio</div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">AGENCE</p>Immeuble Chester One, Villa 85 bis<br>Ngor Almadies, Dakar</div>
+<div><p style="margin: 0 0 8px; color: #F0B424; font-size: 11px; letter-spacing: .25em">CONTACT</p>+221 78 123 02 02<br>+221 78 751 26 26<br>contact@orimexo.com</div>
+</div>
+<p style="margin: 56px 0 0; font-size: 12px; color: #8C877E">© 2027 ORIMEXO SARL · RCCM [À FOURNIR] · NINEA [À FOURNIR] · Mentions légales · CGV · Confidentialité · Cookies</p>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4500}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { a: 0 }; }
+  renderVals() {
+    const aud = [
+      { label: 'Une entreprise', text: 'Facility, bases vie, navettes : confiez vos services et suivez-les en temps réel.', cta: 'DEMANDER UN DEVIS' },
+      { label: 'Un groupe international', text: 'Your local partner: subcontracting, white label and local content.', cta: 'CONTACT OUR TEAM' },
+      { label: 'Un dirigeant', text: 'Programme Executive : un concierge attitré, une réponse garantie.', cta: 'DÉCOUVRIR EXECUTIVE' },
+      { label: 'Un visiteur à accueillir', text: 'Transfert depuis l’AIBD, chauffeur à l’heure : réservez et payez en ligne.', cta: 'RÉSERVER UN TRANSFERT' }
+    ];
+    const s = this.state.a;
+    const base = 'min-height: 44px; padding: 10px 18px; border-radius: 999px; font: 500 13px Montserrat, sans-serif; cursor: pointer; ';
+    const metiers = [
+      ['Facility', 'Des sites qui fonctionnent, sans interruption'],
+      ['Site Support', 'Des bases vie à la hauteur des opérations'],
+      ['Mobility', 'Chaque trajet assuré, chaque horaire tenu'],
+      ['Relocation', 'Une arrivée sereine, une installation réussie'],
+      ['Business Development', 'S’implanter et prospérer au Sénégal'],
+      ['Events', 'Recevoir au Sénégal, à la hauteur des grands rendez-vous'],
+      ['Concierge', 'L’attention réservée à ceux qui comptent']
+    ].map((m, i) => ({ num: String(i + 1).padStart(2, '0'), name: m[0], promise: m[1] }));
+    return {
+      cur: aud[s],
+      metiers,
+      aud: aud.map((x, i) => ({ ...x, pick: () => this.setState({ a: i }),
+        style: base + (i === s ? 'background: #1A1814; color: #F7F2E8; border: 1px solid #1A1814;' : 'background: transparent; color: #1A1814; border: 1px solid #C9BCA3;') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

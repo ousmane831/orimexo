@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ORIMEXO — Demande de devis</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0D0C}
+a{color:#F0B424;text-decoration:none}a:hover{color:#FFE08A}
+.btn-gold{background:linear-gradient(100deg,#F0B424,#C98410)}
+input,textarea{box-sizing:border-box;width:100%;background:#15130F;border:1px solid rgba(247,242,232,.18);color:#F7F2E8;font:500 15px Montserrat,sans-serif;padding:14px 16px;min-height:50px}
+input:focus,textarea:focus{outline:2px solid #F0B424;outline-offset:1px}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #F7F2E8; background: #0E0D0C; min-height: 100vh">
+<header style="border-bottom: 1px solid rgba(247,242,232,.12)">
+<div style="max-width: 1320px; margin: 0 auto; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F7F2E8"><img src="/_blob/920ada74ff53b7e061b583c832af972f" alt="" style="width: 40px; height: 40px"><span style="font-family: Cinzel, serif; font-size: 20px; letter-spacing: .28em">ORIMEXO</span></a>
+<a href="Main.dc.html" style="font-size: 13px; color: #B5AFA4">✕ Quitter</a>
+</div>
+</header>
+
+<div style="max-width: 1320px; margin: 0 auto; padding: 56px 40px 80px; display: flex; flex-wrap: wrap; gap: 56px">
+<!-- FORM -->
+<main style="flex: 999 1 600px; min-width: 0">
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4"><div style="{{s.style}}"><span style="font-family: Cinzel, serif">{{s.n}}</span> {{s.label}}</div></sc-for>
+</div>
+
+<sc-if value="{{is1}}" hint-placeholder-val="{{ true }}">
+<h1 style="margin: 44px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: 1.05">De quel métier avez-vous besoin ?</h1>
+<p style="margin: 12px 0 0; color: #B5AFA4; font-size: 15px">Les questions suivantes s'adaptent à votre choix.</p>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<sc-for list="{{metiers}}" as="m" hint-placeholder-count="7">
+<button type="button" onClick="{{m.pick}}" style="{{m.style}}"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 26px">{{m.name}}</span><span style="display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; opacity: .75">{{m.hint}}</span></button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{is2}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 44px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: 1.05">{{q.title}}</h1>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{q.fields}}" as="f" hint-placeholder-count="3"><label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: .12em; color: #F0B424">{{f.label}}<input type="text" placeholder="{{f.ph}}"></label></sc-for>
+</div>
+<p style="margin: 32px 0 12px; font-size: 12px; letter-spacing: .12em; color: #F0B424">SERVICES SOUHAITÉS</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.toggle}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; margin-top: 24px; font-size: 12px; letter-spacing: .12em; color: #F0B424">PIÈCES JOINTES (PLANS, LISTES…)<span style="border: 1px dashed rgba(240,180,36,.5); padding: 24px; text-align: center; color: #B5AFA4; letter-spacing: 0; font-size: 14px">Glissez vos fichiers ici ou <span style="color: #F0B424">parcourez</span></span></label>
+</sc-if>
+
+<sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 44px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: 1.05">Comment vous joindre ?</h1>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: .12em; color: #F0B424">NOM ET PRÉNOM<input type="text"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: .12em; color: #F0B424">ENTREPRISE<input type="text"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: .12em; color: #F0B424">COURRIEL PROFESSIONNEL<input type="email"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: .12em; color: #F0B424">TÉLÉPHONE / WHATSAPP<input type="tel" placeholder="+221"></label>
+</div>
+<label style="margin-top: 22px; display: flex; gap: 12px; align-items: flex-start; font-size: 13px; line-height: 1.6; color: #B5AFA4"><input type="checkbox" style="width: 20px; min-height: 20px; height: 20px; margin: 2px 0 0; flex: none">J'accepte que mes données soient traitées pour répondre à ma demande, conformément à la politique de confidentialité.</label>
+</sc-if>
+
+<sc-if value="{{is4}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 56px; border: 1px solid rgba(240,180,36,.4); padding: 48px; background: linear-gradient(140deg, #1B160D, #0E0D0C 70%)">
+<img src="/_blob/920ada74ff53b7e061b583c832af972f" alt="" style="width: 56px; height: 56px">
+<p style="margin: 24px 0 0; font-family: Cinzel, serif; letter-spacing: .3em; font-size: 13px; color: #F0B424">DEM-2027-000149 · REÇUE</p>
+<h1 style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 48px; line-height: 1.1">Votre demande est entre de bonnes mains.</h1>
+<p style="margin: 18px 0 0; font-size: 16px; line-height: 1.75; color: #D9D3C7; max-width: 620px">Un responsable de compte l'étudie et vous adresse un devis en ligne, à signer électroniquement. Vous suivez chaque étape dans votre espace client. Confirmation envoyée par courriel et WhatsApp.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px"><a href="#" class="btn-gold" style="padding: 16px 26px; color: #0E0D0C; font-weight: 600; font-size: 12px; letter-spacing: .14em">CRÉER MON ESPACE CLIENT</a><a href="Main.dc.html" style="padding: 16px 26px; border: 1px solid rgba(247,242,232,.35); color: #F7F2E8; font-size: 12px; letter-spacing: .14em">RETOUR À L'ACCUEIL</a></div>
+</div>
+</sc-if>
+
+<sc-if value="{{showNav}}" hint-placeholder-val="{{ true }}">
+<div style="margin-top: 44px; padding-top: 28px; border-top: 1px solid rgba(247,242,232,.12); display: flex; justify-content: space-between; gap: 16px">
+<button type="button" onClick="{{back}}" style="min-height: 54px; padding: 0 26px; background: transparent; border: 1px solid rgba(247,242,232,.3); color: #F7F2E8; font: 500 12px Montserrat, sans-serif; letter-spacing: .14em; cursor: pointer">← RETOUR</button>
+<button type="button" onClick="{{next}}" class="btn-gold" style="min-height: 54px; padding: 0 32px; border: 0; color: #0E0D0C; font: 600 12px Montserrat, sans-serif; letter-spacing: .14em; cursor: pointer">{{nextLabel}}</button>
+</div>
+</sc-if>
+</main>
+
+<!-- SUMMARY -->
+<aside style="flex: 1 1 320px; align-self: flex-start; background: #F7F2E8; color: #1A1814; padding: 32px">
+<p style="margin: 0; font-size: 11px; letter-spacing: .25em; color: #6B655B">VOTRE DEMANDE</p>
+<p style="margin: 14px 0 0; font-family: Cinzel, serif; font-size: 13px; letter-spacing: .2em; color: #8A5A06">ORIMEXO {{metierUp}}</p>
+<p style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.15">{{metierHint}}</p>
+<div style="margin-top: 20px; border-top: 1px solid #D8CDB8; padding-top: 16px; font-size: 14px; line-height: 1.7; color: #4A453D">{{chosenText}}</div>
+<div style="margin-top: 24px; border-top: 1px solid #D8CDB8; padding-top: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: #4A453D">
+<span>Réponse d'un responsable de compte</span><span>Devis en ligne, signature électronique</span><span>Acompte payable en ligne ou par virement</span>
+</div>
+</aside>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { step: 1, m: 1, chosen: ['Hébergement et accès', 'Restauration collective'] }; }
+  renderVals() {
+    const M = [
+      ['Facility', 'Propreté, maintenance, services généraux'],
+      ['Site Support', 'Exploitation de base vie'],
+      ['Mobility', 'Navettes, chauffeurs, flotte'],
+      ['Relocation', 'Installation d’un collaborateur'],
+      ['Business Development', 'Implantation au Sénégal'],
+      ['Events', 'Conférence, délégation, séminaire'],
+      ['Concierge', 'Conciergerie d’entreprise ou Executive']
+    ];
+    const Q = {
+      0: { title: 'Parlez-nous de votre site.', fields: [['SITE ET ADRESSE', 'Siège, Diamniadio'], ['SURFACE (M²)', '4 500'], ['FRÉQUENCE', 'Quotidienne']], chips: ['Propreté et hygiène', 'Maintenance technique', 'Énergie', 'Services généraux'] },
+      1: { title: 'Parlez-nous de votre base vie.', fields: [['SITE', 'Projet minier, Kédougou'], ['EFFECTIF À HÉBERGER', '350 personnes'], ['DURÉE', '24 mois']], chips: ['Hébergement et accès', 'Restauration collective', 'Blanchisserie', 'Vie du camp'] },
+      2: { title: 'Parlez-nous de vos trajets.', fields: [['SITES À DESSERVIR', 'Dakar → Diamniadio'], ['PASSAGERS PAR JOUR', '120'], ['HORAIRES', '06:30 et 18:00']], chips: ['Navette du personnel', 'Chauffeur de direction', 'Transferts aéroport', 'Gestion de flotte'] },
+      d: { title: 'Décrivez votre besoin.', fields: [['OBJET', ''], ['DATE SOUHAITÉE', ''], ['NOMBRE DE PERSONNES', '']], chips: ['Étude initiale', 'Accompagnement complet', 'Ponctuel', 'Dans la durée'] }
+    };
+    const st = this.state.step, m = this.state.m;
+    const q = Q[m] || Q.d;
+    const chosen = this.state.chosen;
+    const labels = ['Métier', 'Besoin', 'Contact', 'Envoi'];
+    return {
+      is1: st === 1, is2: st === 2, is3: st === 3, is4: st === 4, showNav: st < 4,
+      nextLabel: st === 3 ? 'ENVOYER LA DEMANDE' : 'CONTINUER →',
+      next: () => this.setState({ step: Math.min(4, st + 1) }),
+      back: () => this.setState({ step: Math.max(1, st - 1) }),
+      steps: labels.map((l, i) => ({ n: String(i + 1), label: l,
+        style: 'padding-top: 12px; font-size: 12px; letter-spacing: .1em; ' + (i + 1 <= st ? 'border-top: 2px solid #F0B424; color: #F0B424;' : 'border-top: 2px solid rgba(247,242,232,.15); color: #8C877E;') })),
+      metiers: M.map((x, i) => ({ name: x[0], hint: x[1],
+        pick: () => this.setState({ m: i, chosen: [] }),
+        style: 'text-align: left; padding: 22px; min-height: 110px; cursor: pointer; font-family: Montserrat, sans-serif; ' + (i === m ? 'background: #F7F2E8; color: #1A1814; border: 1px solid #F0B424;' : 'background: #15130F; color: #F7F2E8; border: 1px solid rgba(247,242,232,.14);') })),
+      q: { title: q.title, fields: q.fields.map(f => ({ label: f[0], ph: f[1] })) },
+      chips: q.chips.map(c => { const on = chosen.includes(c); return { label: c, on: on ? 'true' : 'false',
+        toggle: () => this.setState({ chosen: on ? chosen.filter(x => x !== c) : chosen.concat(c) }),
+        style: 'min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font: 500 13px Montserrat, sans-serif; ' + (on ? 'background: #F0B424; color: #0E0D0C; border: 1px solid #F0B424;' : 'background: transparent; color: #F7F2E8; border: 1px solid rgba(247,242,232,.3);') }; }),
+      metierUp: M[m][0].toUpperCase(), metierHint: M[m][1],
+      chosenText: chosen.length ? chosen.join(' · ') : 'Choisissez les services souhaités à l’étape suivante.'
+    };
+  }
+}
+</script>
+</body>
+</html>

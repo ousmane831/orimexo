@@ -1,0 +1,19 @@
+{
+  "name": "orimexo-platform",
+  "private": true,
+  "description": "Plateforme numérique ORIMEXO : site institutionnel, espace client, outil de pilotage, application de terrain",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @orimexo/web",
+    "build": "npm run build -w @orimexo/web",
+    "start": "npm run start -w @orimexo/web",
+    "lint": "npm run lint -w @orimexo/web",
+    "typecheck": "npm run typecheck -w @orimexo/web"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
