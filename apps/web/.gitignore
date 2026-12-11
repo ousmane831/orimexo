@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# courriels écrits en développement sans SMTP
+/.outbox/
+!.env.example

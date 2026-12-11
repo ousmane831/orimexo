@@ -32,7 +32,7 @@ export function ContactForm({ locale, t, q }: { locale: string; t: Dictionary["c
       <Honeypot />
       {state.status === "error" && (
         <p role="alert" className="border-l-2 border-[#a3261b] bg-white/70 px-4 py-3 text-sm text-[#a3261b] md:col-span-2">
-          {q.errors.generic}
+          {q.errors[state.message ?? "generic"]}
         </p>
       )}
       <TextField name="name" label={q.name} autoComplete="name" required error={err("name")} />

@@ -215,6 +215,8 @@ const fr = {
       consent: "Votre accord est nécessaire pour traiter la demande.",
       metier: "Choisissez un métier.",
       generic: "La demande n’a pas pu être envoyée. Vérifiez les champs signalés.",
+      send: "Votre demande n’a pas pu être transmise pour le moment. Réessayez dans quelques minutes ou appelez-nous.",
+      rate: "Trop de demandes envoyées depuis cette connexion. Réessayez dans quelques minutes.",
     },
   },
   contact: {
@@ -257,6 +259,18 @@ const fr = {
     capital: "Capital social",
     phone: "Téléphone",
     email: "Courriel",
+  },
+  emails: {
+    quoteSubject: "ORIMEXO a bien reçu votre demande de devis",
+    contactSubject: "ORIMEXO a bien reçu votre message",
+    greeting: "Bonjour {name},",
+    greetingAnonymous: "Bonjour,",
+    quoteIntro: "Nous avons bien reçu votre demande de devis pour ORIMEXO {metier}. Un interlocuteur dédié l’étudie et revient vers vous rapidement.",
+    contactIntro: "Nous avons bien reçu votre message. Un membre de notre équipe vous répond rapidement.",
+    servicesLabel: "Prestations sélectionnées",
+    urgent: "Pour toute urgence, appelez-nous au {phone}.",
+    signature: "L’équipe ORIMEXO",
+    automatic: "Ce courriel est envoyé automatiquement suite à une demande faite sur orimexo.com. Si vous n’êtes pas à l’origine de cette demande, ignorez-le.",
   },
   notFound: {
     title: "Cette page n’existe pas ou a été déplacée.",

@@ -42,10 +42,27 @@ Accueil, Le groupe, Nos métiers et les 7 pages métier, Secteurs, Groupes inter
 Carrières, Contact, Demande de devis (3 étapes, questions propres à chaque métier), Espace client (page d'attente),
 Mentions légales, 404. Plan du site et robots.txt générés automatiquement.
 
+## Courriels des formulaires
+
+Chaque demande de devis ou de contact envoie deux courriels ([apps/web/src/lib/mail/](apps/web/src/lib/mail/)) :
+
+1. **à l'équipe** (en français, toutes les informations, « Répondre à » sur l'adresse du client) ;
+   si cet envoi échoue, le visiteur est invité à réessayer ou à appeler ;
+2. **au client**, un accusé de réception dans sa langue, qui ne reprend que des éléments sûrs
+   (son nom s'il ressemble à un nom, le métier, les prestations du catalogue) : le formulaire ne peut
+   pas servir à faire envoyer un texte libre à un tiers.
+
+Protections : champ piège anti-robot, 5 demandes par connexion et par 10 minutes, échappement HTML,
+aucune donnée personnelle dans les journaux. Textes dans les dictionnaires (`emails`).
+
+En développement sans SMTP, les courriels sont écrits dans `apps/web/.outbox/` (fichiers `.eml`, ignorés par git).
+
 ## Reste à brancher avant la mise en ligne
 
-- **Envoi des demandes** : [apps/web/src/lib/leads.ts](apps/web/src/lib/leads.ts) journalise aujourd'hui les demandes de devis et de contact.
-  Brancher l'envoi de courriels (équipe et accusé de réception), puis l'API du lot 2.
+- **SMTP de production** : renseigner les variables de [apps/web/.env.example](apps/web/.env.example) chez l'hébergeur
+  (fournisseur au choix : Brevo, Mailjet, Amazon SES…), avec un domaine expéditeur authentifié (SPF, DKIM, DMARC).
+  Sans SMTP, en production, les formulaires affichent une erreur d'envoi plutôt que de perdre la demande.
+- **API du lot 2** : créer la demande via `POST /demandes` dans [apps/web/src/lib/leads.ts](apps/web/src/lib/leads.ts).
 - **Données légales** : RCCM, NINEA, capital social et hébergeur dans [apps/web/src/content/company.ts](apps/web/src/content/company.ts).
 - **Textes juridiques** : conditions générales, politique de confidentialité et cookies (ORIMEXO et son conseil juridique).
 - **Photos** : les emplacements affichent la photo attendue ; remplacer `PhotoPlaceholder` par `next/image` à la livraison.

@@ -2,14 +2,31 @@
 
 import { z } from "zod";
 import { getMetier } from "@/content/metiers";
-import { deliverLead } from "@/lib/leads";
+import { headers } from "next/headers";
+import { deliverLead, type Lead } from "@/lib/leads";
+import { allow } from "@/lib/rate-limit";
 
 export type ErrorCode = "required" | "email" | "phone" | "consent" | "metier";
 
 export type FormState = {
   status: "idle" | "error" | "success";
   errors?: Partial<Record<string, ErrorCode>>;
+  /** Erreur d'ensemble : envoi impossible ou trop de demandes. */
+  message?: "send" | "rate";
 };
+
+/** Limite d'envoi par connexion, puis transmission ; renvoie l'état à afficher. */
+async function send(lead: Lead): Promise<FormState> {
+  const h = await headers();
+  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "local";
+  if (!allow(ip)) return { status: "error", message: "rate" };
+  try {
+    await deliverLead(lead);
+    return { status: "success" };
+  } catch {
+    return { status: "error", message: "send" };
+  }
+}
 
 const phone = z
   .string()
@@ -70,8 +87,7 @@ export async function submitQuote(_prev: FormState, formData: FormData): Promise
 
   const { consent, ...data } = parsed.data;
   void consent; // accord vérifié par le schéma, non transmis
-  await deliverLead({ kind: "quote", ...data, answers });
-  return { status: "success" };
+  return send({ kind: "quote", ...data, answers });
 }
 
 const contactSchema = z.object({
@@ -99,6 +115,5 @@ export async function submitContact(_prev: FormState, formData: FormData): Promi
 
   const { consent, ...data } = parsed.data;
   void consent;
-  await deliverLead({ kind: "contact", ...data });
-  return { status: "success" };
+  return send({ kind: "contact", ...data });
 }

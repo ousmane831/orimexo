@@ -217,6 +217,8 @@ const en: Dictionary = {
       consent: "Your consent is required to process the request.",
       metier: "Choose a service.",
       generic: "The request could not be sent. Please check the highlighted fields.",
+      send: "Your request could not be sent right now. Please try again in a few minutes or call us.",
+      rate: "Too many requests from this connection. Please try again in a few minutes.",
     },
   },
   contact: {
@@ -259,6 +261,18 @@ const en: Dictionary = {
     capital: "Share capital",
     phone: "Phone",
     email: "Email",
+  },
+  emails: {
+    quoteSubject: "ORIMEXO has received your quote request",
+    contactSubject: "ORIMEXO has received your message",
+    greeting: "Hello {name},",
+    greetingAnonymous: "Hello,",
+    quoteIntro: "We have received your quote request for ORIMEXO {metier}. A dedicated contact is reviewing it and will get back to you shortly.",
+    contactIntro: "We have received your message. A member of our team will reply shortly.",
+    servicesLabel: "Selected services",
+    urgent: "For anything urgent, call us on {phone}.",
+    signature: "The ORIMEXO team",
+    automatic: "This email was sent automatically following a request made on orimexo.com. If you did not make this request, please ignore it.",
   },
   notFound: {
     title: "This page does not exist or has been moved.",

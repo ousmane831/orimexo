@@ -110,7 +110,7 @@ export function QuoteForm({
 
         {state.status === "error" && (
           <p role="alert" className="mt-8 border-l-2 border-[#a3261b] bg-white/70 px-4 py-3 text-sm text-[#a3261b]">
-            {t.errors.generic}
+            {t.errors[state.message ?? "generic"]}
           </p>
         )}
 
